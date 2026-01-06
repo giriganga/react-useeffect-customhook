@@ -36,6 +36,7 @@ function App() {
           </li>
         ))}
       </ul>
+      <h2>User List</h2>
       <UserList />
     </div>
   );
